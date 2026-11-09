@@ -11,6 +11,7 @@ Grilled meat is more filling than meat from a furnace.
 |---|---|---|
 | Raw Beef | <img src="images/items/grilled_steak.png" width="24" height="24" alt="Grilled Steak" title="Grilled Steak"> Grilled Steak | 10 s |
 | Raw Porkchop | <img src="images/items/grilled_porkchop.png" width="24" height="24" alt="Grilled Porkchop" title="Grilled Porkchop"> Grilled Porkchop | 10 s |
+| <img src="images/items/raw_bacon.png" width="24" height="24" alt="Raw Bacon" title="Raw Bacon"> Raw Bacon | <img src="images/items/cooked_bacon.png" width="24" height="24" alt="Cooked Bacon" title="Cooked Bacon"> Cooked Bacon | 6 s |
 | Raw Chicken | <img src="images/items/grilled_chicken.png" width="24" height="24" alt="Grilled Chicken" title="Grilled Chicken"> Grilled Chicken | 10 s |
 | Raw Mutton | <img src="images/items/grilled_mutton.png" width="24" height="24" alt="Grilled Mutton" title="Grilled Mutton"> Grilled Mutton | 10 s |
 | <img src="images/items/meat_skewer.png" width="24" height="24" alt="Meat Skewer" title="Meat Skewer"> Meat Skewer | <img src="images/items/grilled_meat_skewer.png" width="24" height="24" alt="Grilled Meat Skewer" title="Grilled Meat Skewer"> Grilled Meat Skewer | 12 s |

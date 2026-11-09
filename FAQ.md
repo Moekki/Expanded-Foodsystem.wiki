@@ -30,6 +30,18 @@ That was untreated water: a normal water bottle, river water in a canteen, or a 
 
 That is the [diet](Diet) system. You ate the same food too often in your last meals. Eat something else for a while and it goes back to normal. The tooltip shows the current value.
 
+### Do brown and blue eggs work?
+
+Yes, on Minecraft 1.21.11 and newer they count as normal eggs in every recipe.
+
+### Where do I get bacon?
+
+Cut a raw porkchop on the [Cutting Board](Cutting-Board) for 3 Raw Bacon, then fry or grill it. Cooked bacon goes into Bacon and Eggs, the BLT Sandwich and Carbonara.
+
+### Can I turn off the farmer trades?
+
+Set `farmer_trades_enabled` to `false` in the [Configuration](Configuration). Offers a villager already has stay; new ones won't include items from this mod. Some spices get a lot rarer that way, since grass and village chests are their only other source.
+
 ### Can I turn off thirst or the diet?
 
 Yes. Both are options in `config/expandedfoodsystem.properties`, see [Configuration](Configuration). On a server, only the server file counts.

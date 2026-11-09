@@ -112,6 +112,10 @@ Wood variants of racks, shelves and counters use the matching planks; only the o
 
 ## Ingredients
 
+### BLT Sandwich
+
+<table><tr><td><table><tr><td align="center" width="40" height="40"><img src="images/items/bread_slice.png" width="32" height="32" alt="Bread Slice" title="Bread Slice"></td><td align="center" width="40" height="40"><img src="images/items/cooked_bacon.png" width="32" height="32" alt="Cooked Bacon" title="Cooked Bacon"></td><td align="center" width="40" height="40"><img src="images/items/cut_lettuce.png" width="32" height="32" alt="Cut Lettuce" title="Cut Lettuce"></td></tr><tr><td align="center" width="40" height="40"><img src="images/items/tomato.png" width="32" height="32" alt="Tomato" title="Tomato"></td><td align="center" width="40" height="40"><img src="images/items/bread_slice.png" width="32" height="32" alt="Bread Slice" title="Bread Slice"></td><td align="center" width="40" height="40"></td></tr><tr><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"></td></tr></table></td><td>➜<br><sub>shapeless</sub></td><td align="center"><img src="images/items/blt_sandwich.png" width="32" height="32" alt="BLT Sandwich" title="BLT Sandwich"><br><b>BLT Sandwich</b></td></tr></table>
+
 ### Blue Candy
 
 <table><tr><td><table><tr><td align="center" width="40" height="40"><img src="images/items/bonbon.png" width="32" height="32" alt="Candy" title="Candy"></td><td align="center" width="40" height="40"><sub>Blue Dye</sub></td><td align="center" width="40" height="40"></td></tr><tr><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"></td></tr><tr><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"></td></tr></table></td><td>➜<br><sub>shapeless</sub></td><td align="center"><img src="images/items/blue_bonbon.png" width="32" height="32" alt="Blue Candy" title="Blue Candy"><br><b>Blue Candy</b></td></tr></table>
@@ -155,6 +159,10 @@ Wood variants of racks, shelves and counters use the matching planks; only the o
 ### Salt
 
 <table><tr><td><table><tr><td align="center" width="40" height="40"><img src="images/items/raw_salt.png" width="32" height="32" alt="Raw Salt" title="Raw Salt"></td><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"></td></tr><tr><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"></td></tr><tr><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"></td></tr></table></td><td>➜<br><sub>furnace</sub></td><td align="center"><img src="images/items/salt.png" width="32" height="32" alt="Salt" title="Salt"><br><b>Salt</b></td></tr></table>
+
+### Salt Pan
+
+<table><tr><td><table><tr><td align="center" width="40" height="40"><sub>Brick</sub></td><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"><sub>Brick</sub></td></tr><tr><td align="center" width="40" height="40"><sub>Brick</sub></td><td align="center" width="40" height="40"><sub>Brick</sub></td><td align="center" width="40" height="40"><sub>Brick</sub></td></tr><tr><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"></td></tr></table></td><td>➜</td><td align="center"><br><b>Salt Pan</b></td></tr></table>
 
 ### Vegetable Skewer
 

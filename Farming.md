@@ -70,6 +70,12 @@ Farmers sell all of them at some level, see [Ingredient Sources](Ingredient-Sour
 
 Salt Ore generates in the Overworld between Y -32 and Y 96, in stone and deepslate, in small veins. Mining it drops **Raw Salt**; smelt that in a furnace to get **Salt**. Salt is used in a lot of recipes, so it's worth keeping a stack around. Village chests and journeyman (level 3) farmers are good backup sources.
 
+You can also farm it with a **Salt Pan**, crafted from five bricks in a U shape:
+
+<img src="images/salt_pan.png" width="640" alt="Salt pans from empty to a full salt crust">
+
+Pour in a water bucket, or put the pan next to a water source and it fills itself. A row of pans along a shore keeps refilling on its own. Under open sky the water evaporates during the day; it stops at night, in the rain and under a roof. Once the white crust is there, right-click for 2 Raw Salt and smelt it like the ore drop. If you break a pan with a finished crust you still get the salt. `salt_pan_evaporation_chance` in the [Configuration](Configuration) changes the speed.
+
 ## With Season System
 
 When [Season System](Integrations#season-system) is installed, it decides in which seasons these crops grow and how fast. Without it, all crops grow all year like vanilla crops.

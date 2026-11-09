@@ -8,6 +8,7 @@ The frying pan cooks one kind of item at a time. Place it on a [heat source](Kit
 | Put in | You get |
 |---|---|
 | Egg | <img src="images/items/fried_egg.png" width="24" height="24" alt="Fried Egg" title="Fried Egg"> Fried Egg |
+| <img src="images/items/raw_bacon.png" width="24" height="24" alt="Raw Bacon" title="Raw Bacon"> Raw Bacon | <img src="images/items/cooked_bacon.png" width="24" height="24" alt="Cooked Bacon" title="Cooked Bacon"> Cooked Bacon |
 | <img src="images/items/bread_slice.png" width="24" height="24" alt="Bread Slice" title="Bread Slice"> Bread Slice | <img src="images/items/toast.png" width="24" height="24" alt="Toast" title="Toast"> Toast |
 | <img src="images/items/cheese_slice.png" width="24" height="24" alt="Cheese Slice" title="Cheese Slice"> Cheese Slice | <img src="images/items/cheese_toast.png" width="24" height="24" alt="Cheese Toast" title="Cheese Toast"> Cheese Toast |
 | <img src="images/items/cod_fillet.png" width="24" height="24" alt="Cod Fillet" title="Cod Fillet"> Cod Fillet | <img src="images/items/fried_cod_fillet.png" width="24" height="24" alt="Fried Cod Fillet" title="Fried Cod Fillet"> Fried Cod Fillet |

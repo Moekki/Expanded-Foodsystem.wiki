@@ -20,6 +20,7 @@ Right-click the board with an empty hand to take an ingredient back off.
 | Bread | any kitchen knife | 3× <img src="images/items/bread_slice.png" width="24" height="24" alt="Bread Slice" title="Bread Slice"> Bread Slice |
 | Raw Cod | any kitchen knife | 2× <img src="images/items/cod_fillet.png" width="24" height="24" alt="Cod Fillet" title="Cod Fillet"> Cod Fillet |
 | Raw Salmon | any kitchen knife | 2× <img src="images/items/salmon_fillet.png" width="24" height="24" alt="Salmon Fillet" title="Salmon Fillet"> Salmon Fillet |
+| Raw Porkchop | any kitchen knife | 3× <img src="images/items/raw_bacon.png" width="24" height="24" alt="Raw Bacon" title="Raw Bacon"> Raw Bacon |
 | Brown Mushroom | any kitchen knife | 2× <img src="images/items/mushroom_pieces.png" width="24" height="24" alt="Mushroom Pieces" title="Mushroom Pieces"> Mushroom Pieces |
 | Red Mushroom | any kitchen knife | 2× <img src="images/items/mushroom_pieces.png" width="24" height="24" alt="Mushroom Pieces" title="Mushroom Pieces"> Mushroom Pieces |
 | <img src="images/items/dough.png" width="24" height="24" alt="Dough" title="Dough"> Dough | Rolling Pin | 2× <img src="images/items/raw_pasta.png" width="24" height="24" alt="Raw Pasta" title="Raw Pasta"> Raw Pasta |

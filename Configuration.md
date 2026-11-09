@@ -252,6 +252,12 @@ Time multiplier for chilling desserts (ice cream, tiramisu) in the fridge.
 
 Default: `1.0` | Range: 0.01 to 20.0
 
+#### `salt_pan_evaporation_chance`
+
+How fast water evaporates in salt pans. 1.0 is normal speed, 0.5 half speed, 0 never.
+
+Default: `1.0` | Range: 0.0 to 1.0
+
 ## Placing food
 
 Sneak and right-click the top of a block with a dish to put it down, right-click it to eat it. All foods of this mod can be placed. The surface needs a full, solid top (no slabs, stairs, fences), snow, ice and leaves are excluded (block tag expandedfoodsystem:food_placement_denied).
@@ -287,5 +293,11 @@ Default: `true` (true or false)
 #### `guide_book_auto_grant_enabled`
 
 Gives every player the Expanded Foodsystem guide book once, on their first join.
+
+Default: `true` (true or false)
+
+#### `farmer_trades_enabled`
+
+Lets farmer villagers offer trades with items of this mod (seeds, spices, salt, ...). Only affects trades unlocked from now on, offers a villager already has stay. Some spices have few other sources (grass, village chests) and get rarer when this is off.
 
 Default: `true` (true or false)

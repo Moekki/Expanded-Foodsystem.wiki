@@ -10,10 +10,12 @@ Effects only apply when the server has buff foods enabled (they are by default).
 | <img src="images/items/apple_juice.png" width="24" height="24" alt="Apple Juice" title="Apple Juice"> Apple Juice | 3 | 2.1 | 40 | – | gives back a glass bottle |
 | <img src="images/items/apple_pie.png" width="24" height="24" alt="Apple Pie" title="Apple Pie"> Apple Pie | 8 | 11.2 | – | Regeneration I, 45 s |  |
 | <img src="images/items/autumn_harvest_stew.png" width="24" height="24" alt="Autumn Harvest Stew" title="Autumn Harvest Stew"> Autumn Harvest Stew | 8 | 13.6 | – | Saturation I, 45 s |  |
+| <img src="images/items/bacon_and_eggs.png" width="24" height="24" alt="Bacon and Eggs" title="Bacon and Eggs"> Bacon and Eggs | 11 | 19.8 | – | – |  |
 | <img src="images/items/beer.png" width="24" height="24" alt="Beer" title="Beer"> Beer | 3 | 2.1 | 30 | Strength I, 3 min |  |
 | <img src="images/items/berry_juice.png" width="24" height="24" alt="Berry Juice" title="Berry Juice"> Berry Juice | 4 | 3.6 | 30 | Regeneration I, 45 s |  |
 | <img src="images/items/berry_pie.png" width="24" height="24" alt="Berry Pie" title="Berry Pie"> Berry Pie | 8 | 11.2 | – | Speed I, 45 s |  |
 | <img src="images/items/black_tea.png" width="24" height="24" alt="Black Tea" title="Black Tea"> Black Tea | 3 | 1.8 | 35 (warm) | Speed I, 45 s |  |
+| <img src="images/items/blt_sandwich.png" width="24" height="24" alt="BLT Sandwich" title="BLT Sandwich"> BLT Sandwich | 9 | 14.4 | – | – |  |
 | <img src="images/items/blue_bonbon.png" width="24" height="24" alt="Blue Candy" title="Blue Candy"> Blue Candy | 1 | 0.2 | – | – |  |
 | <img src="images/items/bread_slice.png" width="24" height="24" alt="Bread Slice" title="Bread Slice"> Bread Slice | 2 | 1.2 | – | – |  |
 | <img src="images/items/cactus_flesh.png" width="24" height="24" alt="Cactus Flesh" title="Cactus Flesh"> Cactus Flesh | 2 | 1 | – | – |  |
@@ -33,6 +35,7 @@ Effects only apply when the server has buff foods enabled (they are by default).
 | <img src="images/items/cider.png" width="24" height="24" alt="Cider" title="Cider"> Cider | 3 | 2.1 | 30 | Speed I, 3 min |  |
 | <img src="images/items/cod_fillet.png" width="24" height="24" alt="Cod Fillet" title="Cod Fillet"> Cod Fillet | 1 | 0.2 | – | – |  |
 | <img src="images/items/coffee.png" width="24" height="24" alt="Coffee" title="Coffee"> Coffee | 3 | 1.8 | 20 (warm) | Haste I, 1 min |  |
+| <img src="images/items/cooked_bacon.png" width="24" height="24" alt="Cooked Bacon" title="Cooked Bacon"> Cooked Bacon | 4 | 4.8 | – | – |  |
 | <img src="images/items/cooked_rice.png" width="24" height="24" alt="Cooked Rice" title="Cooked Rice"> Cooked Rice | 4 | 3.6 | – | – |  |
 | <img src="images/items/corn.png" width="24" height="24" alt="Corn" title="Corn"> Corn | 3 | 2.1 | – | – |  |
 | <img src="images/items/cornbread.png" width="24" height="24" alt="Cornbread" title="Cornbread"> Cornbread | 6 | 7.8 | – | – |  |
@@ -99,6 +102,7 @@ Effects only apply when the server has buff foods enabled (they are by default).
 | <img src="images/items/pizza.png" width="24" height="24" alt="Pizza" title="Pizza"> Pizza | 10 | 18 | – | Strength I, 45 s |  |
 | <img src="images/items/potato_gratin.png" width="24" height="24" alt="Potato Gratin" title="Potato Gratin"> Potato Gratin | 9 | 15.3 | – | – |  |
 | <img src="images/items/purified_water_bottle.png" width="24" height="24" alt="Purified Water" title="Purified Water"> Purified Water | 0 | 0 | – | – | gives back a glass bottle |
+| <img src="images/items/raw_bacon.png" width="24" height="24" alt="Raw Bacon" title="Raw Bacon"> Raw Bacon | 1 | 0.4 | – | – |  |
 | <img src="images/items/red_bonbon.png" width="24" height="24" alt="Red Candy" title="Red Candy"> Red Candy | 1 | 0.2 | – | – |  |
 | <img src="images/items/refreshing_cactus_juice.png" width="24" height="24" alt="Refreshing Cactus Juice" title="Refreshing Cactus Juice"> Refreshing Cactus Juice | 4 | 2.8 | 40 | Fire Resistance I, 45 s |  |
 | <img src="images/items/rice_pudding.png" width="24" height="24" alt="Rice Pudding" title="Rice Pudding"> Rice Pudding | 6 | 6 | – | – |  |
